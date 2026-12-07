@@ -22,6 +22,9 @@ chefs <- read.csv(paste0(directory,"Top Chef - Chef details.csv"))
       summarise(seasonNumber=min(seasonNumber,na.rm=T)) %>%
       # Drop Bryan V from US Masters; he was on US first
       filter(!(name == "Bryan Voltaggio" & series == "US Masters")) %>%
+      # Claudette changed her name, so need to update this to reflect that
+      mutate(name = ifelse(name %in% "Claudette Zepeda Wilkins"
+                           ,"Claudette Zepeda",name)) %>%
       # bring on year of their season
       full_join(epi)
 
