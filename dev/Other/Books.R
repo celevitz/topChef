@@ -75,14 +75,17 @@ library(ggplot2)
     geom_bar(stat="identity",color="white") +
     geom_text(aes(y=label.y,label=`Number of books`),check_overlap = F) +
     scale_y_continuous(breaks = seq(0, 11, by = 1)) +
-    scale_x_continuous(breaks = seq(1998, 2026,by=2)) +
+    scale_x_continuous(breaks = seq(1998, 2026,by=2)) + xlab("") +
     scale_fill_manual("Role", values = c("Contestant" = "orange"
                                            , "Judge" = "gray"))+
     labs(title="Number of cookbooks and memoirs by Top Chef contestants and Judges"
-            ,caption = "Kristen Kish is counted as a contestant. Data collected by Carly Levitz.") +
-    theme(plot.caption = element_text(face = "italic")
+         ,caption = "Kristen Kish is counted as a contestant. Data collected by Carly Levitz.\nFind full list of books at Top Chef Reference by searching Carly's name on Tableau Public.") +
+    theme(plot.caption = element_text(face = "italic",hjust=0)
+          ,plot.caption.position = "plot"
+          ,plot.title = element_text(size=16,hjust=.5)
+          ,plot.title.position = "plot"
           ,axis.line = element_line(color="black")
           ,axis.ticks = element_line(color="black")
-          ,axis.text=element_text(color="black",size=10)
+          ,axis.text=element_text(color="black",size=12)
           ,plot.background = element_blank()
           ,panel.background = element_blank())
