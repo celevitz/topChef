@@ -79,7 +79,7 @@ library(ggplot2)
     scale_fill_manual("Role", values = c("Contestant" = "orange"
                                            , "Judge" = "gray"))+
     labs(title="Number of cookbooks and memoirs by Top Chef contestants and Judges"
-         ,caption = "Kristen Kish is counted as a contestant. Data collected by Carly Levitz.\nFind full list of books at Top Chef Reference by searching Carly's name on Tableau Public.") +
+         ,caption = "Kristen Kish is counted as a contestant. Data collected by Carly Levitz.\nFind full list of books at Top Chef Reference: https://public.tableau.com/app/profile/carly.levitz/viz/TopChefReference/Tableofcontents") +
     theme(plot.caption = element_text(face = "italic",hjust=0)
           ,plot.caption.position = "plot"
           ,plot.title = element_text(size=16,hjust=.5)
