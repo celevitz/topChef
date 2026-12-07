@@ -50,3 +50,13 @@ bookdata <- read.csv(paste0(directory,"Top Chef - Books.csv"))
             ,paste0(directory,"Top Chef - Books with season data.csv")
             ,row.names=FALSE)
 
+##############################################################################
+## Book Analysis
+##############################################################################
+usbooks <- books %>%
+    filter(Series == "US") %>%
+    # for now, considering Kristen as a contestant
+    mutate(Role = ifelse(Chef %in% c("Padma Lakshmi","Gail Simmons","Katie Lee"
+                                     ,"Tom Colicchio"),"Judge","Contestant"))
+
+
