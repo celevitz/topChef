@@ -1,6 +1,8 @@
 ## Carly Levitz
-## March 31, 2024
+## Written: March 31, 2024
+## Updated: December 6, 2026
 ## Combine info about books with the chefs' first season
+## Note: you'll need to download the book data as CSV, not Excel
 
 library(tidyverse)
 
